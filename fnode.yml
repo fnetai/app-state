@@ -1,0 +1,29 @@
+name: app-state
+
+npm::name: "@fnet/app-state"
+s::repo.url: https://github.com/fnetai/app-state.git
+
+features:
+  s::runtime.type: node
+  cli: false
+  app: false
+  dts: true
+
+commands:
+  test:
+    description: Run the tests of the store, on the source
+    usage: frun test
+    steps:
+      - node --test tests/*.test.mjs
+
+  bench:
+    description: Time the writes of the store on a state of about 1,200 objects
+    usage: frun bench
+    steps:
+      - node tests/bench.mjs
+
+  deploy:
+    description: Publish the package to the registry
+    usage: frun deploy
+    steps:
+      - fnode deploy
