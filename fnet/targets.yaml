@@ -2,7 +2,7 @@
 npm-default:
   type: npm
   enabled: true
-  version: "0.1.0"  
+  version: "0.1.1"  
   params:
     # bin: some-bin-name
     name: "@fnet/app-state"
