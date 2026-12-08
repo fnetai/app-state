@@ -4,7 +4,7 @@ npm::name: "@fnet/app-state"
 s::repo.url: https://github.com/fnetai/app-state.git
 
 features:
-  s::runtime.type: node
+  s::runtime.type: bun
   cli: false
   app: false
   dts: true
